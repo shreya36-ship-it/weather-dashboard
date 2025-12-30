@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-container">
+  <header>
+    <h1>Weather Pro</h1>
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city...">
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <!-- Current Weather -->
+  <section class="current-weather">
+    <div class="weather-main">
+      <h2 id="city">--</h2>
+      <img id="weatherIcon" src="" alt="icon">
+      <h3 id="temp">--°C</h3>
+      <p id="description">--</p>
+    </div>
+    <div class="weather-details">
+      <div><span>Feels Like</span><p id="feels">--°C</p></div>
+      <div><span>Humidity</span><p id="humidity">--%</p></div>
+      <div><span>Wind</span><p id="wind">-- m/s</p></div>
+    </div>
+  </section>
+
+  <!-- 7-Day Forecast -->
+  <section class="forecast">
+    <h2>7-Day Forecast</h2>
+    <div class="forecast-grid" id="forecast"></div>
+  </section>
+
+  <footer>Built by Shreya | Hosted on AWS S3</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

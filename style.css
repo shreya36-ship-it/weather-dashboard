@@ -1,0 +1,105 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+
+body {
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  color:#fff;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding:20px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 { font-weight:700; margin-bottom:15px; }
+
+.search-box {
+  display:flex; justify-content:center; gap:10px;
+}
+
+.search-box input {
+  padding:10px 15px;
+  border-radius:12px;
+  border:none;
+  outline:none;
+  width:250px;
+}
+
+.search-box button {
+  padding:10px 15px;
+  border-radius:12px;
+  border:none;
+  background:#00c6ff;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.search-box button:hover { background:#009edc; }
+
+/* CURRENT WEATHER */
+.current-weather {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-radius:20px;
+  padding:20px;
+  margin-bottom:30px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.weather-main h2 { font-size:2rem; margin-bottom:10px; }
+.weather-main h3 { font-size:3rem; margin-bottom:10px; }
+.weather-main img { width:80px; margin-bottom:10px; }
+
+.weather-details {
+  display:flex; justify-content:space-around; width:100%; margin-top:15px;
+}
+
+.weather-details div {
+  background: rgba(255,255,255,0.2);
+  padding:12px 20px;
+  border-radius:15px;
+  text-align:center;
+}
+
+/* FORECAST */
+.forecast h2 { margin-bottom:15px; text-align:center; }
+
+.forecast-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:15px;
+}
+
+.forecast-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-radius:15px;
+  padding:15px;
+  text-align:center;
+}
+
+.forecast-card img { width:50px; margin:10px 0; }
+
+/* FOOTER */
+footer {
+  text-align:center;
+  margin-top:30px;
+  font-size:0.8rem;
+  opacity:0.8;
+}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+  .weather-details { flex-direction:column; gap:10px; }
+}
+
+
